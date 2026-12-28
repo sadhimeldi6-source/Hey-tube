@@ -5,10 +5,15 @@
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
-    "build": "echo HeyTube Ready"
+    "build": "npm install && npx cap sync android"
   },
   "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/core": "^7.4.3",
     "express": "^4.21.2",
     "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3"
   }
 }
