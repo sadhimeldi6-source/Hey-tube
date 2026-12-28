@@ -1,21 +1,14 @@
-const express = require("express");
-const app = express();
-
-app.use(express.json());
-
-app.get("/", (req, res) => {
-  res.send("Welcome to HeyTube Server!");
-});
-
-app.get("/api/status", (req, res) => {
-  res.json({
-    app: "HeyTube",
-    status: "Online"
-  });
-});
-
-const PORT = process.env.PORT || 3000;
-
-app.listen(PORT, () => {
-  console.log("HeyTube Server Started on " + PORT);
-});
+{
+  "name": "heytube",
+  "version": "1.0.0",
+  "description": "HeyTube Video App",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "build": "echo HeyTube Ready"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "cors": "^2.8.5"
+  }
+}
