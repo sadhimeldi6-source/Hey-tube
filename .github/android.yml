@@ -1,0 +1,11 @@
+name: HeyTube Android Build
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: HeyTube
+        run: echo "HeyTube Build Started"
