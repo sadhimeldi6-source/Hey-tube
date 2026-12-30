@@ -19,23 +19,20 @@ jobs:
         with:
           node-version: 20
 
-      - name: Install dependencies
-        run: npm install
-
-      - name: Build web app
-        run: npm run build
-
       - name: Setup Java
         uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: 21
 
-      - name: Setup Android
-        run: |
-          npm install @capacitor/android
-          npx cap add android
-          npx cap sync android
+      - name: Install dependencies
+        run: npm install
+
+      - name: Add Android
+        run: npx cap add android
+
+      - name: Sync Android
+        run: npx cap sync android
 
       - name: Build APK
         run: |
